@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Cors;
 using Microsoft.AspNetCore.Mvc;
 using System.Collections.Generic;
 using System.Threading.Tasks;
@@ -8,9 +9,11 @@ namespace UsersApi.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
+    [EnableCors("AllowAngularClient")] // ✅ Forzamos CORS en este controller
     public class UsersController : ControllerBase
     {
         private readonly IUserService _service;
+
         public UsersController(IUserService service)
         {
             _service = service;

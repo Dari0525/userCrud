@@ -159,3 +159,4 @@ C:\users-api\UsersApi\obj\Debug\net8.0\refint\UsersApi.dll
 C:\users-api\UsersApi\obj\Debug\net8.0\UsersApi.pdb
 C:\users-api\UsersApi\obj\Debug\net8.0\UsersApi.genruntimeconfig.cache
 C:\users-api\UsersApi\obj\Debug\net8.0\ref\UsersApi.dll
+C:\users-api\UsersApi\obj\Debug\net8.0\UsersApi.sourcelink.json
